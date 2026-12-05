@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaja Pico.css</title>
+  <!-- Povezava do Pico.css -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Obrazec za nov vnos</h1>
+    <p>V obrazec lahko vpišemo podatke za nov oglas v šolskem oglasniku.</p>
+
+    <form>
+      <label for="naslov">Naslov</label>
+      <input type="text" id="naslov" name="naslov" placeholder="Vpiši naslov..." required>
+
+      <label for="kategorija">Kategorija</label>
+      <select id="kategorija" name="kategorija" required>
+        <option value="" selected disabled>Izberi kategorijo...</option>
+        <option value="solske-potrebscine">Šolske potrebščine</option>
+        <option value="sportna-oprema">Športna oprema</option>
+        <option value="dogodki">Dogodki</option>
+        <option value="ostalo">Ostalo</option>
+      </select>
+
+      <label for="opis">Opis</label>
+      <textarea id="opis" name="opis" placeholder="Podrobnejši opis..." rows="5"></textarea>
+
+      <button type="submit">Shrani podatke</button>
+      <button type="reset" class="secondary">Prekliči</button>
+    </form>
+  </main>
+</body>
+</html>
